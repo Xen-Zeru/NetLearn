@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Environment variables / secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+
+# Uploaded avatars
+uploads/avatars/*
+!uploads/avatars/.gitkeep
+
+# OS / editor noise
+.DS_Store
+.vscode/
